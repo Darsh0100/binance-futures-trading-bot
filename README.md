@@ -59,7 +59,7 @@ trading_bot/
 Clone the repository:
 
 ```bash
-git clone <your-github-repository-url>
+git clone https://github.com/Darsh0100/binance-futures-trading-bot.git
 ```
 
 Move into the project directory:
